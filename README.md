@@ -1,3 +1,5 @@
+> Built in 2013. No longer maintained.
+
 OOP PHP Login/Register System
 ===============================
 
